@@ -1,0 +1,7 @@
+{
+  "name": "Copy of SafetyGuard AI - Inspeção SST",
+  "description": "Assistente Especialista em Engenharia de Segurança do Trabalho para análise automatizada de EPIs e conformidade com as NRs em canteiros de obras.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
